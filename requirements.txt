@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+emcee
+corner
+# only needed for tests/test_models.py
+galpy
+astropy
